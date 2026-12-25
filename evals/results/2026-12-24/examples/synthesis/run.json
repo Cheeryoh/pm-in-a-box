@@ -1,0 +1,12 @@
+{
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "models_reported": [
+    "claude-sonnet-5-6"
+  ],
+  "date": "2026-12-24",
+  "command": "claude -p --model claude-sonnet-5-6 --effort medium --safe-mode --setting-sources \"\" --strict-mcp-config --tools \"\" --no-session-persistence --output-format json --system-prompt \"<tools/_shared/RULES.md + tools/synthesis/PROMPT.md>\" < input",
+  "input_sha256": "b94fbcb71ef53f599ab1e99bfb2a58cbf5d41aef8c12277986829b2f19ba519a",
+  "prompt_sha256": "228483f59a599d894f25a9d9d5b22a2de7cfcc3f6ed1ac9d4e86aaf91409f759",
+  "output_sha256": "61d7fb0b951bf8213c964dd3d5b56a18e8dd6d5bf1a6588a72fca9c56aa87cb3"
+}

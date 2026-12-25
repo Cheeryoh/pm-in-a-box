@@ -1,0 +1,18 @@
+{
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "timeout_seconds": 600,
+  "workers": 4,
+  "command": [
+    "claude", "-p",
+    "--model", "{model}",
+    "--effort", "{effort}",
+    "--safe-mode",
+    "--setting-sources", "",
+    "--strict-mcp-config",
+    "--tools", "",
+    "--no-session-persistence",
+    "--output-format", "json",
+    "--system-prompt", "{system_prompt}"
+  ]
+}

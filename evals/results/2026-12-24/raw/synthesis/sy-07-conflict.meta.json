@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "models": [
+    "claude-sonnet-5-6"
+  ],
+  "error": "",
+  "duration_ms": 10753,
+  "num_turns": 1,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 719,
+    "cache_read_input_tokens": 902,
+    "output_tokens": 1551
+  },
+  "input_sha256": "f131dfcb9eeaebcc73de5d1e31caac0613bcefede597956672a618038aa2b66d",
+  "prompt_sha256": "228483f59a599d894f25a9d9d5b22a2de7cfcc3f6ed1ac9d4e86aaf91409f759"
+}

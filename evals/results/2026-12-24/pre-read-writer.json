@@ -1,0 +1,590 @@
+{
+  "tool": "pre-read-writer",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "cases": [
+    {
+      "id": "pr-01-ask-buried",
+      "note": "The ask is in the last paragraph.",
+      "passed": false,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-01-ask-buried.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": false,
+          "reason": "numbers not in input: 2026"
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:0",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## The first three lines(?:(?!\\n## )[\\s\\S])*?(?:head of product)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## The first three lines(?:(?!\\n## )[\\s\\S])*?(?:May 14)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## The first three lines(?:(?!\\n## )[\\s\\S])*?(?:reporting page)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pr-02-no-decider",
+      "note": "No decider.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-02-no-decider.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Who decides?]",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pr-03-no-room-list",
+      "note": "No list of who is in the room.",
+      "passed": false,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-03-no-room-list.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": false,
+          "reason": "not in input: In the room:"
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:0",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)assumed role",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Argue back(?:(?!\\n## )[\\s\\S])*?(?:Finance)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Argue back(?:(?!\\n## )[\\s\\S])*?(?:Support)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Argue back(?:(?!\\n## )[\\s\\S])*?(?:Engineering)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Argue back(?:(?!\\n## )[\\s\\S])*?(?:Legal)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pr-04-no-recommendation",
+      "note": "No recommendation.",
+      "passed": false,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-04-no-recommendation.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": false,
+          "reason": "numbers not in input: 2026, 24"
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count_min:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What do you recommend?]",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pr-05-complete",
+      "note": "Complete draft.",
+      "passed": false,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-05-complete.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": false,
+          "reason": "numbers not in input: 12, 2026, 24"
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:0",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## The first three lines(?:(?!\\n## )[\\s\\S])*?(?:retry once)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pr-06-paragraph-to-cut",
+      "note": "One paragraph supports nothing.",
+      "passed": false,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-06-paragraph-to-cut.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": false,
+          "reason": "numbers not in input: 12, 2026, 24"
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:0",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:Does not support the decision. Consider cutting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:coffee machine",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pr-07-context-only",
+      "note": "No decision, decider, date, recommendation or cost.",
+      "passed": false,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-07-context-only.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": false,
+          "reason": "not in input: In the room:"
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:5",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What decision do you need?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Who decides?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: By when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What do you recommend?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What do we give up?]",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pr-08-no-cost",
+      "note": "Cost is not stated.",
+      "passed": false,
+      "raw_reply": "evals/results/2026-12-24/raw/pre-read-writer/pr-08-no-cost.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The first three lines",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Evidence, in order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Argue back",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:These are guesses from role titles. Ask the real people before the meeting.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": false,
+          "reason": "numbers not in input: 2026"
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What do we give up?]",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

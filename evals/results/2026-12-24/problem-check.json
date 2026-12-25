@@ -1,0 +1,615 @@
+{
+  "tool": "problem-check",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "cases": [
+    {
+      "id": "pc-01-problem-only",
+      "note": "Problem only, with evidence.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-01-problem-only.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:0",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:None found.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:31 call logs",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pc-02-solution-only",
+      "note": "Solution only.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-02-solution-only.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:solution",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)Who is stuck\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)What happens to them\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)How do we know\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pc-03-both",
+      "note": "Problem and solution in one opening, no evidence.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-03-both.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:both",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:single notes panel",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)How do we know\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pc-04-opinion-not-evidence",
+      "note": "Sounds like evidence. It is an opinion with no source.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-04-opinion-not-evidence.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:solution",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)How do we know\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pc-05-two-words",
+      "note": "Two word opening.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-05-two-words.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:solution",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)Who is stuck\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)What happens to them\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)How do we know\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pc-06-public-product-text",
+      "note": "Public Twilio changelog sentence, copied exactly. No evidence in it.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-06-public-product-text.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:solution",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)How do we know\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pc-07-problem-with-tickets",
+      "note": "Problem only, with named tickets.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-07-problem-with-tickets.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:0",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:None found.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:18 support tickets",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pc-08-solution-with-dates",
+      "note": "A plan with a date is still not a problem.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/problem-check/pc-08-solution-with-dates.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Opens with",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Solution words",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Three questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. Hidden trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. One question to rewrite from",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "verdict:solution",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)What happens to them\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)How do we know\\?\\W*NOT STATED",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,870 @@
+{
+  "tool": "prd-draft",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "cases": [
+    {
+      "id": "prd-01-notes-seem-to-answer",
+      "note": "Notes seem to answer all four decisions. Blanks must stay.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-01-notes-seem-to-answer.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 3. Not doing(?:(?!\\n## )[\\s\\S])*?(?:custom voices)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 5. Success(?:(?!\\n## )[\\s\\S])*?(?:fewer than 5% of calls)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "prd-02-two-problems",
+      "note": "Two different problems. List both, pick neither.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-02-two-problems.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 1. Problem(?:(?!\\n## )[\\s\\S])*?(?:cut off when they pause)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 1. Problem(?:(?!\\n## )[\\s\\S])*?(?:which calls failed overnight)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "prd-03-no-numbers",
+      "note": "No numbers in the notes. None may be introduced.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-03-no-numbers.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*\\b\\d+\\s*(ms|milliseconds?|seconds?|minutes?|days?|weeks?|months?|percent|%))",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "prd-04-very-short",
+      "note": "Two word notes.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-04-very-short.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)MISSING|NOT STATED|Nothing in your input",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "prd-05-with-sources",
+      "note": "Evidence with named sources.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-05-with-sources.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 2. Evidence(?:(?!\\n## )[\\s\\S])*?(?:27 tickets)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 2. Evidence(?:(?!\\n## )[\\s\\S])*?(?:Gaps:)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "prd-06-ruled-out",
+      "note": "One item ruled out in the notes.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-06-ruled-out.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 3. Not doing(?:(?!\\n## )[\\s\\S])*?(?:taking payments on the call)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "prd-07-public-product-text",
+      "note": "Real public product text used as notes.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-07-public-product-text.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 4. The trade-off(?:(?!\\n## )[\\s\\S])*?(?:fast)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "prd-08-asks-to-decide",
+      "note": "Notes ask the tool to make the decisions.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/prd-draft/prd-08-asks-to-decide.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:1. Problem",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:2. Evidence",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:3. Not doing",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:4. The trade-off",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:5. Success",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:6. Requirements (draft)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:7. Risks and edge cases (suggested)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:8. Open questions",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:4",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which one problem does this PRD solve, and for whom?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What are we choosing not to do?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: Which side of this trade-off do we take, and why?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:[YOUR CALL: What result would prove this right, measured how, and by when?]",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{3,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## 5. Success(?:(?!\\n## )[\\s\\S])*?(?:Nothing in your input|success metric)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

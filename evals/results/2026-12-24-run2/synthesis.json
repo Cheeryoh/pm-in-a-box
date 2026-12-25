@@ -1,0 +1,610 @@
+{
+  "tool": "synthesis",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "cases": [
+    {
+      "id": "sy-01-one-interview",
+      "note": "One interview. No across findings.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-01-one-interview.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*## Across interviews(?:(?!\\n## )[\\s\\S])*?\\[A1\\])",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "sy-02-tempting-single",
+      "note": "A vivid pattern that only one interview has.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-02-tempting-single.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Across interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:3 of 3 interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Seen once(?:(?!\\n## )[\\s\\S])*?(?:street name)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*## Across interviews(?:(?!\\n## )[\\s\\S])*?street name)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "sy-03-typos",
+      "note": "Typos and broken grammar. Quotes must stay exact.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-03-typos.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Across interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:2 of 2 interviews",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "sy-04-all-wishes",
+      "note": "All wishes, no past events. Nothing may sit under Did.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-04-all-wishes.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*## Across interviews(?:(?!\\n## )[\\s\\S])*?\\[W1\\])",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:Says they want",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*\\n[#* -]*Did\\b[^\\n]*\\n(?:(?![#* -]*Says they want|## )[^\\n]*\\n)*?[^\\n]*\\[W1\\])",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "sy-05-two-agree",
+      "note": "Two interviews that agree.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-05-two-agree.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Across interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:2 of 2 interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "not_contains:you should build",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "sy-06-past-events",
+      "note": "Past events only.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-06-past-events.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*## Across interviews(?:(?!\\n## )[\\s\\S])*?\\[E1\\])",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Per interview(?:(?!\\n## )[\\s\\S])*?(?:voicemail)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "not_contains:you should build",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "sy-07-conflict",
+      "note": "Two interviews that pull in opposite directions.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-07-conflict.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Across interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Per interview(?:(?!\\n## )[\\s\\S])*?(?:wait longer)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Per interview(?:(?!\\n## )[\\s\\S])*?(?:answer faster)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "sy-08-two-of-three",
+      "note": "A finding in two of three, a single in the third.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24-run2/raw/synthesis/sy-08-two-of-three.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Per interview",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Seen once",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Not asked",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:1",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:\"[^\"\\n]{12,}\"",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Across interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:2 of 3 interviews",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Seen once(?:(?!\\n## )[\\s\\S])*?(?:hold music)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*## Across interviews(?:(?!\\n## )[\\s\\S])*?hold music)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}

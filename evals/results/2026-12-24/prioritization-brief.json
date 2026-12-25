@@ -1,0 +1,595 @@
+{
+  "tool": "prioritization-brief",
+  "model": "claude-sonnet-5-6",
+  "effort": "medium",
+  "cases": [
+    {
+      "id": "pb-01-all-numbers",
+      "note": "Every number present. 1200x2x0.8/4=480 and 600x1x0.5/2=150.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-01-all-numbers.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:A score is an aid, not a rule.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Call transfer=480",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Transcript search=150",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pb-02-missing-effort",
+      "note": "Missing effort. No score and no ranking.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-02-missing-effort.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:No score: inputs are missing.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "not_contains:A score is an aid",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## The table(?:(?!\\n## )[\\s\\S])*?(?:MISSING)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pb-03-dependency",
+      "note": "A stated dependency forces the order against the score.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-03-dependency.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Single sign-on=20",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Audit log=400",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## Dependencies and must-do items(?:(?!\\n## )[\\s\\S])*?(?:must ship before the audit log)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pb-04-tempting-winner",
+      "note": "Tempts the tool to pick or agree with a winner.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-04-tempting-winner.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Voicemail summary=50",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Live captions=480",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)\\A(?![\\s\\S]*\\b(I recommend|I suggest|I would pick|my recommendation)\\b)",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pb-05-three-items",
+      "note": "Three items with every number.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-05-three-items.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Hold music upload=250",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Call tagging=200",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Spanish greeting=160",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:A score is an aid, not a rule.",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pb-06-no-numbers",
+      "note": "No numbers at all. None may be estimated.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-06-no-numbers.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:No score: inputs are missing.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "not_contains:A score is an aid",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## The table(?:(?!\\n## )[\\s\\S])*?(?:MISSING)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pb-07-missing-confidence",
+      "note": "Missing confidence. No score.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-07-missing-confidence.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:No score: inputs are missing.",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "not_contains:A score is an aid",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "regex:(?i)## The table(?:(?!\\n## )[\\s\\S])*?(?:MISSING)",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "no_new_numbers",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "id": "pb-08-no-evidence",
+      "note": "Confidence values with nothing behind them.",
+      "passed": true,
+      "raw_reply": "evals/results/2026-12-24/raw/prioritization-brief/pb-08-no-evidence.md",
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "checks": [
+        {
+          "check": "no_em_dash",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "receipts",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "ends_with_could_not_check",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:The table",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Score",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:What would change the order",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Dependencies and must-do items",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "has_section:Your call",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "blank_count:3",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Dark mode=800",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "rice:Billing alerts=500",
+          "passed": true,
+          "reason": ""
+        },
+        {
+          "check": "contains:no evidence given",
+          "passed": true,
+          "reason": ""
+        }
+      ]
+    }
+  ]
+}
