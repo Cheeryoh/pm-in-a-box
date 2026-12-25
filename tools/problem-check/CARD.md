@@ -22,12 +22,12 @@ It will not rewrite your first line. It leaves the trade-off as a blank for you.
 It reads only your words, so it cannot tell whether the evidence you name is real or strong.
 
 ## Feedback loop
-When a PM marks a reply wrong, that reply becomes a new test case. So the test set grows from real failures.
+Planned, not running yet. In a pilot, a PM flags a wrong reply. The tool's owner checks it, removes anything sensitive and adds it to the test set. So the test set grows from real failures.
 
 ## Adoption target
 Measure: PMs who ran it on a real opening in a given week.
 
-A target is set only after a baseline exists. No baseline exists yet.
+No target yet, because no baseline exists. Plan: in a four-week pilot, count the eligible PMs who use it on real work and those who come back a second time. Set the target with the product lead after the pilot. Ask the PMs who did not come back why, before widening access.
 
 ## Baseline to capture first
 - Current performance on each chosen measure, before launch. Published practice (AWS guidance, DORA). Use the same definition before and after.

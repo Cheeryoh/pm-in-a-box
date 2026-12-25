@@ -22,12 +22,12 @@ It will not say which finding matters most or recommend what to build.
 In the first test run it once silently fixed a typo inside a quote, so check every quote against the transcript.
 
 ## Feedback loop
-When a PM marks a reply wrong, that reply becomes a new test case. So the test set grows from real failures.
+Planned, not running yet. In a pilot, a PM flags a wrong reply. The tool's owner checks it, removes anything sensitive and adds it to the test set. So the test set grows from real failures.
 
 ## Adoption target
 Measure: PMs who ran it on real transcripts in a given week.
 
-A target is set only after a baseline exists. No baseline exists yet.
+No target yet, because no baseline exists. Plan: in a four-week pilot, count the eligible PMs who use it on real work and those who come back a second time. Set the target with the product lead after the pilot. Ask the PMs who did not come back why, before widening access.
 
 ## Baseline to capture first
 - Current performance on each chosen measure, before launch. Published practice (AWS guidance, DORA). Use the same definition before and after.

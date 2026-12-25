@@ -22,12 +22,12 @@ It will not supply a missing decision, decider, date, recommendation or cost. Ea
 The tests do not check that every paragraph of your draft is kept, so compare the evidence list with your draft.
 
 ## Feedback loop
-When a PM marks a reply wrong, that reply becomes a new test case. So the test set grows from real failures.
+Planned, not running yet. In a pilot, a PM flags a wrong reply. The tool's owner checks it, removes anything sensitive and adds it to the test set. So the test set grows from real failures.
 
 ## Adoption target
 Measure: PMs who sent a pre-read built with it for a real decision in a given month.
 
-A target is set only after a baseline exists. No baseline exists yet.
+No target yet, because no baseline exists. Plan: in a four-week pilot, count the eligible PMs who use it on real work and those who come back a second time. Set the target with the product lead after the pilot. Ask the PMs who did not come back why, before widening access.
 
 ## Baseline to capture first
 - Current performance on each chosen measure, before launch. Published practice (AWS guidance, DORA). Use the same definition before and after.
