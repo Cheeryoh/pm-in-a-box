@@ -16,10 +16,10 @@ The rules are asked of the model. They are not guaranteed. The test results belo
 
 | Tool | Lesson | Job |
 | --- | --- | --- |
-| [Problem check](tools/problem-check/CARD.md) | 101 Problem before solution | Says whether an opening is a problem or a solution, and finds the evidence or says NOT STATED. |
+| [Problem check](tools/problem-check/CARD.md) | 101 Problem before solution; 401 Coach the PRD, don't rewrite it | Says whether an opening is a problem or a solution, and finds the evidence or says NOT STATED. |
 | [Prioritization brief](tools/prioritization-brief/CARD.md) | 101 Prioritization | Lays out the inputs, estimates nothing and leaves the choice blank. |
 | [PRD draft](tools/prd-draft/CARD.md) | 201 Draft with AI, keep the decisions | Drafts a PRD from notes and leaves four decisions blank. |
-| [Synthesis](tools/synthesis/CARD.md) | 201 Synthesis with a check step | Summarizes interviews with a quote under every sentence. |
+| [Synthesis](tools/synthesis/CARD.md) | 101 Discovery: ask about the last time; 201 Synthesis with a check step | Summarizes interviews with a quote under every sentence. |
 | [Pre-read writer](tools/pre-read-writer/CARD.md) | 301 The pre-read | Puts decision, recommendation and cost first, then argues back. |
 
 ## Use it in two minutes

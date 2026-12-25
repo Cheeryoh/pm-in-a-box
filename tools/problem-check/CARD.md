@@ -35,6 +35,6 @@ A target is set only after a baseline exists. No baseline exists yet.
 - A sample of PRDs scored blind on a rubric, before and after. SUGGESTION ONLY: adapted from eval practice.
 
 ## Lesson it belongs to
-101 Problem before solution.
+101 Problem before solution. 401 Coach the PRD, don't rewrite it.
 
 Prompt: [PROMPT.md](PROMPT.md). Shared rules: [RULES.md](../_shared/RULES.md). Tests: [cases.jsonl](tests/cases.jsonl). Recorded run: [input](examples/input.md), [output](examples/output.md), [run record](examples/run.json).

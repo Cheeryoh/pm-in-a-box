@@ -35,6 +35,6 @@ A target is set only after a baseline exists. No baseline exists yet.
 - Wait time and handoffs between workflow steps. Published practice (DORA value stream mapping guide).
 
 ## Lesson it belongs to
-201 Synthesis with a check step.
+101 Discovery: ask about the last time. 201 Synthesis with a check step.
 
 Prompt: [PROMPT.md](PROMPT.md). Shared rules: [RULES.md](../_shared/RULES.md). Tests: [cases.jsonl](tests/cases.jsonl). Recorded run: [input](examples/input.md), [output](examples/output.md), [run record](examples/run.json).
